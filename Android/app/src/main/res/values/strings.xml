@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">累计计数器</string>
+    <string name="counter_title">累计计数</string>
+    <string name="hint_zero">还没有开始，点击下面按钮开始累计</string>
+    <string name="hint_counted">已累计 %1$d 次</string>
+    <string name="add_one">点我 +1</string>
+    <string name="minus_one">误点 -1</string>
+    <string name="reset">清零</string>
+    <string name="cannot_go_below_zero">计数已经是 0 了</string>
+    <string name="reset_done">已清零</string>
+</resources>

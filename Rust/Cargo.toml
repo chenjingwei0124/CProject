@@ -1,0 +1,76 @@
+[package]
+name = "rustlearn"
+version = "0.1.0"
+edition = "2021"
+description = "RustLearn：面向初学者的 Rust 中文模块化教程"
+
+# 每个模块都是一个独立的 bin，可用 `cargo run --bin 名称` 单独运行。
+# 全部代码只依赖标准库，因此也可以直接用 `rustc 文件` 单独编译。
+
+[[bin]]
+name = "m00_hello_world"
+path = "modules/00_hello_world/main.rs"
+
+[[bin]]
+name = "m01_variables_and_types"
+path = "modules/01_variables_and_types/main.rs"
+
+[[bin]]
+name = "m02_functions_and_control_flow"
+path = "modules/02_functions_and_control_flow/main.rs"
+
+[[bin]]
+name = "m03_ownership"
+path = "modules/03_ownership/main.rs"
+
+[[bin]]
+name = "m04_structs"
+path = "modules/04_structs/main.rs"
+
+[[bin]]
+name = "m05_enums_and_pattern_matching"
+path = "modules/05_enums_and_pattern_matching/main.rs"
+
+[[bin]]
+name = "m06_collections"
+path = "modules/06_collections/main.rs"
+
+[[bin]]
+name = "m07_error_handling"
+path = "modules/07_error_handling/main.rs"
+
+[[bin]]
+name = "m08_generics_and_traits"
+path = "modules/08_generics_and_traits/main.rs"
+
+[[bin]]
+name = "m09_lifetimes"
+path = "modules/09_lifetimes/main.rs"
+
+[[bin]]
+name = "m10_closures_and_iterators"
+path = "modules/10_closures_and_iterators/main.rs"
+
+[[bin]]
+name = "m11_smart_pointers"
+path = "modules/11_smart_pointers/main.rs"
+
+[[bin]]
+name = "m12_concurrency"
+path = "modules/12_concurrency/main.rs"
+
+[[bin]]
+name = "m13_modules_and_cargo"
+path = "modules/13_modules_and_cargo/main.rs"
+
+[[bin]]
+name = "m14_file_io_and_cli"
+path = "modules/14_file_io_and_cli/main.rs"
+
+[[bin]]
+name = "m15_testing"
+path = "modules/15_testing/main.rs"
+
+[[bin]]
+name = "m16_mini_project"
+path = "modules/16_mini_project/main.rs"

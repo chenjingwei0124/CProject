@@ -1,0 +1,16 @@
+menu "ESP32Learn course configuration"
+
+    config ADC_CHANNEL_NUMBER
+        int "ADC1 channel number"
+        range 0 7
+        default 6
+        help
+            On classic ESP32, ADC1 channel 6 is GPIO34. Channel-to-GPIO mapping
+            differs between ESP32 family chips; check the target datasheet.
+
+    config ADC_SAMPLE_COUNT
+        int "Samples per reported value"
+        range 1 256
+        default 64
+
+endmenu

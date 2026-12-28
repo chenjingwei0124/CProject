@@ -1,0 +1,13 @@
+menu "ESP32Learn course configuration"
+
+    config PWM_LED_GPIO
+        int "LED GPIO number"
+        range 0 33
+        default 2
+
+    config PWM_FREQUENCY_HZ
+        int "PWM frequency in Hz"
+        range 100 20000
+        default 5000
+
+endmenu

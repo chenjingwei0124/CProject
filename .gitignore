@@ -17,3 +17,10 @@ CProject/CLearn/modules/01_getting_started/hello_world
 CProject/CLearn/modules/04_control_flow/control_flow
 CProject/CLearn/modules/06_arrays_and_strings/arrays_and_strings
 CProject/CLearn/modules/07_pointers/pointers
+
+# ESP-IDF generated files and local secrets
+ESP32Learn/**/build/
+ESP32Learn/**/sdkconfig
+ESP32Learn/**/sdkconfig.old
+ESP32Learn/**/managed_components/
+ESP32Learn/**/dependencies.lock

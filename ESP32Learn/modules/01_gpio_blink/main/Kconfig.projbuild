@@ -1,0 +1,16 @@
+menu "ESP32Learn course configuration"
+
+    config BLINK_GPIO
+        int "LED GPIO number"
+        range 0 33
+        default 2
+        help
+            GPIO connected to an active-high LED. GPIO2 is common on classic
+            ESP32 development boards, but verify your board schematic.
+
+    config BLINK_PERIOD_MS
+        int "Blink period in milliseconds"
+        range 100 10000
+        default 1000
+
+endmenu

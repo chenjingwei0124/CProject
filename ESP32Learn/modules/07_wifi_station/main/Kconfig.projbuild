@@ -1,0 +1,16 @@
+menu "ESP32Learn course configuration"
+
+    config ESP_WIFI_SSID
+        string "Wi-Fi SSID"
+        default ""
+
+    config ESP_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default ""
+
+    config ESP_WIFI_MAXIMUM_RETRY
+        int "Maximum reconnect attempts before reporting failure"
+        range 1 100
+        default 5
+
+endmenu
