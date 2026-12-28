@@ -1,0 +1,29 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color accent_dark
+color card_bg
+color page_bg
+color text_primary
+color text_secondary
+drawable bg_button_primary
+drawable bg_button_secondary
+drawable bg_page
+drawable ic_launcher_foreground
+id add_button
+id count_text
+id hint_text
+id minus_button
+id reset_button
+layout activity_main
+mipmap ic_launcher
+string add_one
+string app_name
+string cannot_go_below_zero
+string counter_title
+string hint_counted
+string hint_zero
+string minus_one
+string reset
+string reset_done
+style Theme.CounterApp

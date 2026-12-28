@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="accent">#FF6B35</color>
+    <color name="accent_dark">#E2531D</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="page_bg">#FFF7F3</color>
+    <color name="text_primary">#2B2622</color>
+    <color name="text_secondary">#9A908A</color>
+    <string name="add_one">点我 +1</string>
+    <string name="app_name">累计计数器</string>
+    <string name="cannot_go_below_zero">计数已经是 0 了</string>
+    <string name="counter_title">累计计数</string>
+    <string name="hint_counted">已累计 %1$d 次</string>
+    <string name="hint_zero">还没有开始，点击下面按钮开始累计</string>
+    <string name="minus_one">误点 -1</string>
+    <string name="reset">清零</string>
+    <string name="reset_done">已清零</string>
+    <style name="Theme.CounterApp" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorPrimaryDark">@color/accent_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/page_bg</item>
+        <item name="android:statusBarColor">@color/page_bg</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="23">true</item>
+        <item name="android:navigationBarColor">@color/page_bg</item>
+    </style>
+</resources>

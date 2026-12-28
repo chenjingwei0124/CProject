@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.example.counter.app-debug-23:/drawable_bg_button_primary.xml.flat",
+        "source": "com.example.counter.app-main-25:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.example.counter.app-debug-23:/drawable_bg_button_secondary.xml.flat",
+        "source": "com.example.counter.app-main-25:/drawable/bg_button_secondary.xml"
+    },
+    {
+        "merged": "com.example.counter.app-debug-23:/layout_activity_main.xml.flat",
+        "source": "com.example.counter.app-main-25:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.counter.app-debug-23:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.counter.app-main-25:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.counter.app-debug-23:/drawable_bg_page.xml.flat",
+        "source": "com.example.counter.app-main-25:/drawable/bg_page.xml"
+    },
+    {
+        "merged": "com.example.counter.app-debug-23:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.counter.app-main-25:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.counter.app-debug-23:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.example.counter.app-main-25:/mipmap-anydpi/ic_launcher.xml"
+    }
+]
