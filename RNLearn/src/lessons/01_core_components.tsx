@@ -1,11 +1,11 @@
-import { Image, StyleSheet, Text, View } from 'react-native';
+import { Image, StyleSheet, Text, View } from "react-native";
 
-import { Card } from '@/components/Card';
-import { LessonLayout } from '@/components/LessonLayout';
-import { findLesson } from '@/course/catalog';
-import { fontSize, radius, spacing, useTheme } from '@/theme';
+import { Card } from "@/components/Card";
+import { LessonLayout } from "@/components/LessonLayout";
+import { findLesson } from "@/course/catalog";
+import { fontSize, radius, spacing, useTheme } from "@/theme";
 
-const lesson = findLesson('01_core_components')!;
+const lesson = findLesson("01_core_components")!;
 
 /**
  * 第 01 课：核心组件与样式
@@ -26,7 +26,8 @@ export default function CoreComponentsLesson() {
       <Card title="View：一切布局的基石">
         <Text style={[styles.paragraph, { color: colors.textSecondary }]}>
           View 支持 padding、margin、borderRadius、backgroundColor 等样式，
-          但不支持 CSS 里的 width: 50% 之外的许多 Web 特性。默认 flexDirection 是 column。
+          但不支持 CSS 里的 width: 50% 之外的许多 Web 特性。默认 flexDirection
+          是 column。
         </Text>
         <View style={[styles.boxRow, { backgroundColor: colors.surfaceAlt }]}>
           <View style={[styles.box, { backgroundColor: colors.primary }]}>
@@ -42,7 +43,13 @@ export default function CoreComponentsLesson() {
       </Card>
 
       <Card title="Text：文字与排版">
-        <Text style={{ color: colors.text, fontSize: fontSize.lg, fontWeight: '700' }}>
+        <Text
+          style={{
+            color: colors.text,
+            fontSize: fontSize.lg,
+            fontWeight: "700",
+          }}
+        >
           一级标题样式
         </Text>
         <Text style={{ color: colors.text, fontSize: fontSize.md }}>
@@ -52,12 +59,21 @@ export default function CoreComponentsLesson() {
           辅助说明：更小、颜色更浅。
         </Text>
         <Text
-          style={{ color: colors.primary, fontSize: fontSize.md, fontWeight: '600' }}
-          numberOfLines={1}>
-          超长文本会被 numberOfLines=1 截断为省略号，这一行写得很长很长很长很长很长很长很长
+          style={{
+            color: colors.primary,
+            fontSize: fontSize.md,
+            fontWeight: "600",
+          }}
+          numberOfLines={1}
+        >
+          超长文本会被 numberOfLines=1
+          截断为省略号，这一行写得很长很长很长很长很长很长很长
         </Text>
         <Text style={{ color: colors.text, fontSize: fontSize.md }}>
-          嵌套的<Text style={{ fontWeight: '800', color: colors.primary }}>粗体强调</Text>
+          嵌套的
+          <Text style={{ fontWeight: "800", color: colors.primary }}>
+            粗体强调
+          </Text>
           ：Text 可以嵌套 Text。
         </Text>
       </Card>
@@ -66,15 +82,17 @@ export default function CoreComponentsLesson() {
         <View style={styles.imageRow}>
           {/* 本地图片用 require，路径相对于本文件 */}
           <Image
-            source={require('@/assets/images/react-logo.png')}
+            source={require("@/assets/images/react-logo.png")}
             style={styles.logo}
             resizeMode="contain"
           />
           <View style={styles.imageText}>
-            <Text style={{ color: colors.text, fontWeight: '600' }}>
+            <Text style={{ color: colors.text, fontWeight: "600" }}>
               require 引入本地图片
             </Text>
-            <Text style={{ color: colors.textSecondary, fontSize: fontSize.sm }}>
+            <Text
+              style={{ color: colors.textSecondary, fontSize: fontSize.sm }}
+            >
               RN 的 Image 必须显式指定宽高，或用 flex 撑开，否则默认尺寸为 0。
             </Text>
           </View>
@@ -84,18 +102,24 @@ export default function CoreComponentsLesson() {
       <Card title="StyleSheet：把样式集中管理">
         <Text style={[styles.paragraph, { color: colors.textSecondary }]}>
           styles 对象写在文件底部，通过 styles.xxx 引用。
-          {'\n'}
+          {"\n"}
           需要动态样式时，用数组形式 [styles.a, 动态样式对象] 覆盖。
         </Text>
         <View style={[styles.pillRow]}>
           <View style={[styles.pill, { backgroundColor: colors.primarySoft }]}>
-            <Text style={{ color: colors.primary, fontSize: fontSize.sm }}>圆角</Text>
+            <Text style={{ color: colors.primary, fontSize: fontSize.sm }}>
+              圆角
+            </Text>
           </View>
           <View style={[styles.pill, { backgroundColor: colors.successSoft }]}>
-            <Text style={{ color: colors.success, fontSize: fontSize.sm }}>间距</Text>
+            <Text style={{ color: colors.success, fontSize: fontSize.sm }}>
+              间距
+            </Text>
           </View>
           <View style={[styles.pill, { backgroundColor: colors.warningSoft }]}>
-            <Text style={{ color: colors.warning, fontSize: fontSize.sm }}>配色</Text>
+            <Text style={{ color: colors.warning, fontSize: fontSize.sm }}>
+              配色
+            </Text>
           </View>
         </View>
       </Card>
@@ -109,7 +133,7 @@ const styles = StyleSheet.create({
     lineHeight: 24,
   },
   boxRow: {
-    flexDirection: 'row',
+    flexDirection: "row",
     gap: spacing.md,
     padding: spacing.md,
     borderRadius: radius.md,
@@ -118,19 +142,19 @@ const styles = StyleSheet.create({
     flex: 1,
     height: 56,
     borderRadius: radius.sm,
-    alignItems: 'center',
-    justifyContent: 'center',
+    alignItems: "center",
+    justifyContent: "center",
   },
   boxText: {
-    color: '#FFFFFF',
-    fontWeight: '700',
+    color: "#FFFFFF",
+    fontWeight: "700",
   },
   caption: {
     fontSize: fontSize.xs,
   },
   imageRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
+    flexDirection: "row",
+    alignItems: "center",
     gap: spacing.lg,
   },
   logo: {
@@ -142,9 +166,9 @@ const styles = StyleSheet.create({
     gap: spacing.xs,
   },
   pillRow: {
-    flexDirection: 'row',
+    flexDirection: "row",
     gap: spacing.sm,
-    flexWrap: 'wrap',
+    flexWrap: "wrap",
   },
   pill: {
     paddingHorizontal: spacing.lg,
